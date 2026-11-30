@@ -9,6 +9,7 @@ A Shopify theme project built to practice Liquid, JavaScript and CSS.
 - **Featured products:** product cards with images, price, Material and Origin, and a View product button.
 - **FAQ:** questions the owner can add and edit.
 - **Announcement bar:** top bar with editable text, color and on/off switch.
+- **Product page metafields:** shows Material and Origin under the product title.
 
 ## Built with
 Liquid, JavaScript, CSS (grid and media queries), Shopify CLI.
@@ -18,6 +19,7 @@ Liquid, JavaScript, CSS (grid and media queries), Shopify CLI.
 ![Featured products](screenshots/featured-products.png)
 ![FAQ](screenshots/faq.png)
 ![Announcement bar](screenshots/announcement-bar.png)
+![Product metafields](screenshots/product-metafields.png)
 
 ## Contact
 - Muhammad Ahmad, Shopify developer, Pakistan 
