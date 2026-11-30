@@ -13,6 +13,16 @@
 
 <div class="product-info">
   <h1>{{ product.title }}</h1>
+{% if product.metafields.custom.material != blank or product.metafields.custom.origin != blank %}
+  <ul class="product-details">
+    {% if product.metafields.custom.material != blank %}
+      <li>Material: {{ product.metafields.custom.material }}</li>
+    {% endif %}
+    {% if product.metafields.custom.origin != blank %}
+      <li>Origin: {{ product.metafields.custom.origin }}</li>
+    {% endif %}
+  </ul>
+{% endif %}
   <p>{{ product.price | money }}</p>
   <p>{{ product.description }}</p>
 </div>
